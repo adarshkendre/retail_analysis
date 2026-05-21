@@ -29,8 +29,8 @@ st.set_page_config(
 st.markdown("""
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
-html, body, [class*="css"] { font-family: 'Inter', sans-serif; }
-.stApp { background: #f0f4f8; }
+html, body, [class*="css"] { font-family: 'Inter', sans-serif; color: #0f172a; }
+.stApp { background: #f0f4f8; color: #0f172a; }
 
 .hero {
     background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
